@@ -1,0 +1,1 @@
+{"name":"Local: PartyMonster","url":"/Users/manasverma/CPP/DIV3/PartyMonster.cpp","tests":[{"id":1778400747515,"input":"6\n2\n()\n2\n)(\n3\n(((\n6\n())(()\n4\n(()(\n5\n)()()\n","output":"YES\nYES\nNO\nYES\nNO\nNO\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/manasverma/CPP/DIV3/PartyMonster.cpp","group":"local","local":true}

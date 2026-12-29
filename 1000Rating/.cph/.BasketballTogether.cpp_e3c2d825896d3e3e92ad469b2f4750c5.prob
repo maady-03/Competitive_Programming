@@ -1,0 +1,1 @@
+{"name":"Local: BasketballTogether","url":"/Users/manasverma/CPP/1000Rating/BasketballTogether.cpp","tests":[{"id":1775310801939,"input":"6 180\n90 80 70 60 50 100\n","output":"2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/manasverma/CPP/1000Rating/BasketballTogether.cpp","group":"local","local":true}

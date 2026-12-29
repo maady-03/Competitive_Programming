@@ -1,0 +1,1 @@
+{"name":"Local: CrimsonTriples","url":"/Users/manasverma/CPP/DIV_2/CrimsonTriples.cpp","tests":[{"id":1782659631403,"input":"3\n1\n2\n20\n","output":"1\n5\n612\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/manasverma/CPP/DIV_2/CrimsonTriples.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: StringRotationGame","url":"/Users/manasverma/CPP/Contest/StringRotationGame.cpp","tests":[{"id":1774101035049,"input":"5\n4\nabcd\n4\nabbc\n4\nabba\n6\nabbccc\n4\nabab\n","output":"4\n4\n3\n4\n4"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/manasverma/CPP/Contest/StringRotationGame.cpp","group":"local","local":true}

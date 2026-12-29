@@ -1,0 +1,1 @@
+{"name":"Local: Removerenove","url":"/Users/manasverma/CPP/DIV3/Removerenove.cpp","tests":[{"id":1782833474077,"input":"4\n4\n0000\n3\n110\n\n\n6\n110011\n6\n101100\n","output":"1\n2\n1\n1\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/manasverma/CPP/DIV3/Removerenove.cpp","group":"local","local":true}
